@@ -1,3 +1,5 @@
+
+
 # whisper_subtitler
 Generate transcriptions and subtitles using OpenAI whisper as a base model, [stable-ts](https://github.com/jianfch/stable-ts) or [whisperx](https://github.com/m-bain/whisperX) as a timestamp stabilizer using ASR models and [pyannote](https://github.com/pyannote/pyannote-audio) / nemo models in order to identify different speakers.
 
@@ -9,7 +11,7 @@ https://user-images.githubusercontent.com/28546866/224303941-0d983f03-d678-46d5-
 3. Transcribe input using VAD and whisper
 4. Run alignment model to stabilize the timestamps from whisper
 5. Perform diarization
-5. Form final results and output.
+6. Form final results and output.
 
 ## Previous pipeline (transcriber_sw | stable-whisper)
 1. Read and preprocess the input file (video or audio)
